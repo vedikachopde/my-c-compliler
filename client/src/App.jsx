@@ -48,7 +48,7 @@ export default function App() {
     setOutput("Compiling and running your C++ program…");
     setActiveTab("output");
     try {
-      const response = await fetch("/api/run", {
+      const response = await fetch("https://my-c-compiler.onrender.com/api/run",{
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ code, stdin })
